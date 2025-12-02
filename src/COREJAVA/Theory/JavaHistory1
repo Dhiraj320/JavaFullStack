@@ -1,0 +1,21 @@
+Java- It is a programming language or It is a set of instruction to perform specific task
+It is invented by james gosling in 1995 in sun microsystem
+Uses-
+We can create standalone application
+We can create web application
+Advantages-
+High level programming language , high level mean its human readable
+it is open source language
+it is secured language
+it is portable in nature
+it works based on WORA(write once run anywhere) architecture
+it is platform independent, it can run on any machine -Window, MacOS, Linux
+
+Types Of Java Code
+We have three types of java code-
+High level code-It is human readable code, written in english,it can modified
+Intermediate level code-It is partially machine and partially human readable, that's why java is secured,
+it is also known as byte code
+low level code- machine readable code, it is in form of  0's and 1's 
+
+

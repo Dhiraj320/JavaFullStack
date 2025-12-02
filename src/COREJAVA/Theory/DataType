@@ -1,0 +1,23 @@
+DataType-It is predefined component, which is used to store what type of data should be present in particular memory location
+or
+It specifies sizes and values to be stored
+There are two type of data type-
+1)Primitive Data Type-
+It stores in the form of keyword
+There are four type-
+Integer-byte, short, int long
+Decimal-float, double
+Boolean-boolean
+Character-char
+2)Non Primitive Data type-
+It Stores in the form of Object
+Its type are
+String
+Array
+Stack
+LL
+Queue
+Map
+
+
+

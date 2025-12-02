@@ -1,0 +1,30 @@
+The Basic Structure Of java Program
+class Main{
+    public static void main(String[]args){
+
+    }
+
+}
+class - this is keyword to create class
+Main- classname
+public- access modifier
+static- calling a main method without creating an object
+void- return type of function, it only print not return anything
+String[]args- passing an argument from command line
+
+Process of Running Java Program
+JDK->JRE->JVM
+JDK- Java Development Kit,It is Full toolkit for developers
+     include JRE+compiler+tools to write, compile & debug java program
+JRE- Java Runtime Environment, Include JVM+ libraries needed to run java program
+JVM- Java Virtual Machine, Executes java bytecode, ensuring platform independent
+
+How to run java program
+javac classname.java ->java classname
+
+Process Behind eyes
+First we create the class , the code in this file is high level code -> save it any location with .java extension-> run the java command javac classname->
+ after compilation->there is two possibilities  - Unsuccessful compilation-it means syntax error occured
+                                                - Successful Compilation - it mean the .class file generated and  the code is in this file is Intermediate level code/byte code
+ -> we got .class file then JVM load this class and converted it into machine readable/low level code(0's and 1's form
+ ->we got our output
