@@ -1,0 +1,19 @@
+Keywords-
+It is predefined words or a collection of reserved by the java language
+It should be written in small case
+each word is used for unique purpose
+ex. if, else, while, extends, implement etc
+
+Identifiers-
+An Identifier in java is the name given to variable, methods, classes, packages, interface etc.
+In short any name you give in a java while coding is called an identifier
+Rules For Identifier-
+Any name should not start with numbers but is can have numbers between
+ex. dhiraj ✔️, 1dhiraj❌
+Any name should not have any special character expect $ and _(underscore), but it should always be in between
+ex. bike$123 ✔️,bike@*#123 ❌
+Any name should not have any space
+ex. dhirajKumawat ✔️,dhiraj Kumawat ❌
+Any name should not be keyword
+For class name  The first letter should be capital, for function and variable  name the first letter should be small
+
