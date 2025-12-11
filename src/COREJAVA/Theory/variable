@@ -1,0 +1,84 @@
+--Variables
+variable in java is used as container which is used to store some data
+Types of variable
+1)Global Variable
+2)Local Variable
+
+1)Global Variable
+- A variable declare inside the class and outside to member of the class is known as global variable.
+2)Local variable
+-A variable declare inside the class and inside the member of class is known s local variable.
+public class EMP{
+        int a=10;// global variable
+        void m1(){
+        int a=10;// local variable
+        }
+        psvm(){
+        }
+}
+Type of Global variable
+1)Static
+2)Non Static
+1)Static- It is a class variable
+There are 3 ways to access it-
+i)Direct access, ii)Object reference access, iii)class reference access
+2)Non Static - It is a Object variable
+Only one way to access it-
+Object reference access
+syntax-
+class EMP{
+    int a=10;
+    static int b=20;
+    psvm(){
+    EMP e1= new EMP();
+    sout(e1.a);// non static access
+    sout(b);//direct static access
+    sout(EMP.b);//class reference static access
+    sout(e1.b);//object reference static access
+    }
+}
+---Scope of global variable
+-Any two global variable should not have same name irrespective to datatype
+class EMP{
+       int a=10;
+       String a="var";
+}
+-A global variable is declared in one place it can be accessed anywhere inside the class
+class EMP{
+        int a=10;
+        void m1(){
+            sout(a);
+        }
+        void m2(){
+            sout(a);
+        }
+}
+
+--Scope of Local Variable
+-In a same member, any two local variable should not have same name, irrespective to datatype
+class EMP{
+    void m1(){
+        int a=20;
+        String a=30;
+    }
+}
+-For the different member we can have the same name irrespective to datatype
+class EMP{
+    void m1(){
+    int a=20;
+    }
+    void m2(){
+    int a=30;
+    }
+}
+-Local variable declared in one place, it can't be accessed outside the member of the class
+class EMP{
+        void m1(){
+        int a=20;
+        sout(a);// can access
+        }
+        void m2(){
+        sout(a);//can't access
+        }
+}
+
